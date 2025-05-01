@@ -1,6 +1,6 @@
 # 📄 Licencia y Uso Profesional de TianguiStore (Versión Extendida)
 
-TianguiStore es un sistema de gestión de comercio electrónico diseñado con una filosofía híbrida: fomentar el aprendizaje y, al mismo tiempo, habilitar modelos comerciales viables, sostenibles y seguros. Este documento establece las condiciones legales, comerciales y técnicas bajo las cuales puede utilizarse el sistema en diferentes contextos.
+TianguiStore es un sistema de gestión de comercio electrónico diseñado con una filosofía híbrida: fomentar el aprendizaje y, al mismo tiempo, habilitar modelos comerciales viables, sostenibles y seguros. 
 
 ---
 
