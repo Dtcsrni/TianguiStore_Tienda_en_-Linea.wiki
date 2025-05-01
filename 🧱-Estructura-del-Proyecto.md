@@ -15,9 +15,9 @@ tianguistore/
 ├── public/
 │   ├── *.html           # Páginas públicas
 │   ├── css/             # Estilos (Tailwind y personalizados)
-│   ├── js/              # Scripts del cliente
-│   └── images/          # Recursos gráficos
-└── routes/              # Modularización de rutas por entidad
+│   ├── js/              # Scripts del cliente frontend
+│   └── imagenes/          # Recursos gráficos
+
 ```
 
 ---
