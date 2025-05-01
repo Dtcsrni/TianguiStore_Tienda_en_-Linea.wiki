@@ -1,30 +1,38 @@
-# 🧱 Estructura del Proyecto
+# 🧱 Estructura del Proyecto TianguiStore
 
-TianguiStore está organizado como un proyecto monolítico modular. A continuación, se detalla la jerarquía de carpetas y las responsabilidades de cada módulo.
+TianguiStore fue concebido como un proyecto modular y mantenible, orientado a la comprensión por parte de estudiantes y desarrolladores. Su diseño permite una separación clara entre backend, frontend, y configuración.
+
+---
+
+## 🧩 Estructura de Carpetas
 
 ```
 tianguistore/
 ├── backend/
-│   ├── routes/          # Rutas del backend agrupadas
-│   ├── controllers/     # Lógica del negocio
-│   ├── models/          # Consultas SQL y acceso a datos
-│   ├── middlewares/     # Validaciones, autenticación, seguridad
-│   ├── db.js            # Conexión MySQL centralizada
-│   ├── auth.js          # Funciones auxiliares de autenticación
-│   └── server.js        # Configuración principal de Express
+│   ├── controllers/             # Lógica del negocio (CRUD, reglas)
+│   ├── middlewares/             # Validaciones, autenticación, seguridad
+│   │   └── validacion/          # Esquemas para express-validator
+│   ├── routes/                  # Definición de endpoints RESTful
+│   ├── utils/                   # JWT, helpers
+│   ├── server.js                # Servidor Express principal
+│   ├── db.js                    # Conexión a base de datos MySQL
+│   ├── .env                     # Configuración sensible
+│   └── estructura_completa_tienda_db.sql
 ├── public/
-│   ├── *.html           # Páginas públicas
-│   ├── css/             # Estilos (Tailwind y personalizados)
-│   ├── js/              # Scripts del cliente frontend
-│   └── imagenes/          # Recursos gráficos
-
+│   ├── componentes/             # Navbar, Footer, etc.
+│   ├── estilo/                  # CSS con Tailwind personalizado
+│   ├── scripts/                 # JS para interacciones cliente
+│   ├── imagenes/                # Imágenes de productos y UI
+│   ├── *.html                   # Vistas del cliente
+├── tests/                       # Casos de prueba futuros (Jest)
+└── README.md
 ```
 
 ---
 
-## 🔍 Principios de diseño utilizados
+## 🎯 Principios de diseño utilizados
 
-- **MVC (Modelo, Vista, Controlador):** Separa la lógica del negocio, la presentación y el acceso a datos.
-- **Modularidad por contexto:** Organiza el proyecto en módulos específicos para facilitar el mantenimiento y la escalabilidad.
-- **Uso de middlewares:** Implementa middlewares para validaciones, autenticación y seguridad.
-- **Enrutamiento explícito:** Define rutas claras y estructuradas para una mejor organización del código.
+- Arquitectura **MVC** modular
+- Separación de capas (controladores, rutas, validaciones)
+- Uso de middlewares como primer filtro de seguridad
+- Preparado para escalabilidad y futuras integraciones
