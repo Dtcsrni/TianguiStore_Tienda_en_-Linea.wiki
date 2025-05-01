@@ -1,39 +1,52 @@
-# 🔧 Instalación y Configuración
+# 🔧 Instalación y Configuración de TianguiStore
 
-Esta sección describe cómo instalar, configurar y ejecutar localmente el proyecto TianguiStore.
+Este documento te guía paso a paso para que puedas clonar, configurar y ejecutar correctamente el sistema **TianguiStore** en un entorno local. Ideal para prácticas educativas, pruebas funcionales o despliegue interno.
 
 ---
 
 ## 📋 Requisitos Previos
 
-Asegúrate de tener instalado:
+Antes de comenzar, asegúrate de tener instalado lo siguiente:
 
-- ✅ Node.js 18.x o superior
-- ✅ MySQL 8.0 o superior
-- ✅ Git
-- ✅ Un editor de texto (Visual Studio Code recomendado)
+- **Node.js** (versión 18 o superior)
+- **MySQL** (v8.0 o superior)
+- **Git** (para clonar el repositorio)
+- **Visual Studio Code** u otro editor de texto
+- **Navegador moderno** (Chrome, Firefox, Edge)
 
 ---
 
-## 🧱 Pasos de Instalación
-
-### 1. Clonar el repositorio
+## 🔽 Clonar el repositorio
 
 ```bash
 git clone https://github.com/Dtcsrni/TianguiStore_Tienda_en_-_Linea.git
 cd TianguiStore_Tienda_en_-_Linea
 ```
 
-### 2. Instalar dependencias del backend
+---
+
+## 📁 Estructura general tras clonar
+
+- `/backend/`: lógica del servidor, controladores, rutas, middleware, conexión DB
+- `/public/`: archivos HTML, CSS, JS visibles al cliente
+- `/routes/`: rutas agrupadas según recursos (productos, pedidos, etc.)
+- `/node_modules/`: dependencias de npm
+- `.env`: variables de entorno
+
+---
+
+## ⚙️ Instalación de dependencias
 
 ```bash
 cd backend
 npm install
 ```
 
-### 3. Configurar archivo `.env`
+---
 
-Crea un archivo `.env` dentro del directorio `backend/` con las siguientes variables:
+## 🔐 Configurar archivo `.env`
+
+Crea un archivo `.env` dentro de la carpeta `backend` y agrega las siguientes variables:
 
 ```env
 PORT=3000
@@ -41,29 +54,27 @@ DB_HOST=localhost
 DB_USER=root
 DB_PASSWORD=tu_clave
 DB_NAME=tianguistore
-JWT_SECRET=secretoseguro
+JWT_SECRET=token_secreto_seguro
 ```
-
-> Asegúrate de que `DB_NAME` exista o crea la base de datos manualmente.
 
 ---
 
-## 🗃️ Importar Base de Datos
+## 🗄️ Importar base de datos
 
-1. Abre MySQL Workbench, phpMyAdmin o línea de comandos.
-2. Ejecuta el script SQL ubicado en `database/schema.sql`.
+1. Abre MySQL Workbench, phpMyAdmin o CLI.
+2. Usa el script `estructura_completa_tienda_db.sql`.
 
 ```bash
-mysql -u root -p tianguistore < database/schema.sql
+mysql -u root -p tianguistore < backend/estructura_completa_tienda_db.sql
 ```
 
 ---
 
-## ▶️ Ejecutar la aplicación
+## ▶️ Ejecutar servidor
 
 ```bash
 cd backend
 node server.js
 ```
 
-Accede desde tu navegador a: [http://localhost:3000](http://localhost:3000)
+Accede desde el navegador a [http://localhost:3000](http://localhost:3000)
