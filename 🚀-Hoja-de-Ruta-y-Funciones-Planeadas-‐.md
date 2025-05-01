@@ -1,73 +1,123 @@
-# 🚀 Hoja de Ruta y Funciones Planeadas - TianguiStore
+# 🚀 Hoja de Ruta y Funciones Planeadas — TianguiStore
 
-Esta hoja de ruta detalla las funcionalidades previstas a corto, mediano y largo plazo para el desarrollo de **TianguiStore**, contemplando tanto mejoras técnicas como ampliaciones funcionales y documentales.
-
----
-
-## 🎯 Visión del proyecto
-
-TianguiStore pretende convertirse en una solución base **modular, educativa y profesional**, que pueda ser adaptada para distintos tipos de negocios. Su diseño considera la enseñanza, la expansión futura y el uso real por PyMEs.
+Esta hoja de ruta expone el plan estratégico para la evolución de **TianguiStore**, alineado con las necesidades reales del mercado de tiendas en línea, estándares modernos de desarrollo, expectativas de PyMEs, y tendencias tecnológicas actuales.
 
 ---
 
-## ✅ Estado actual (v0.2.0 alfa)
+## 🎯 Visión del Proyecto
 
-- ✔️ Backend funcional con Express.js y MySQL
-- ✔️ Autenticación por JWT
-- ✔️ Rutas protegidas por roles
-- ✔️ Frontend estático con Tailwind CSS y JS modular
-- ✔️ CRUD de productos, pedidos y usuarios operativo
-- ✔️ Middleware robusto para validación
+**TianguiStore** tiene como misión ser una plataforma:
 
----
-
-## 🔜 Para versión 1.0 (Q4 2025)
-
-### 🛡️ Seguridad y control de acceso
-- 🔐 2FA por correo o autenticador
-- 📉 Expiración dinámica de tokens y refresh
-- 🚨 Logging de accesos anómalos
-
-### 📬 Comunicación y notificaciones
-- 📧 Envío de correos de confirmación con `nodemailer`
-- 🔔 Alertas internas en dashboard de admin
-
-### 📦 Inventario y ventas
-- 📊 Panel administrativo con métricas de ventas
-- 📉 Alertas por stock bajo
-- 📄 Exportación de pedidos a PDF y Excel
-
-### 🧪 Calidad y DevOps
-- 🧪 Test coverage del 80% (Jest + Supertest)
-- 🤖 CI/CD vía GitHub Actions
-- 🎨 Linting automático y pre-commit hooks
-
-### 📘 Documentación
-- 🧭 OpenAPI + Swagger UI en `/api-docs`
-- 📚 Wiki dividido por módulos y casos de uso
+- Modular: cada componente puede extenderse sin afectar otros módulos.
+- Educativa: sirve como base para prácticas académicas en desarrollo web, bases de datos, seguridad y UX.
+- Profesional: preparada para despliegues reales con seguridad, escalabilidad y control administrativo.
+- Comunitaria: que permita a estudiantes, makers y PyMEs colaborar, adaptar y desplegar soluciones reales de e-commerce.
 
 ---
 
-## 💡 Ideas para versiones futuras
+## ✅ Estado actual (Versión 0.2.0 alfa)
 
-- 🏪 Módulo multi-tienda
-- 🌎 Localización multiidioma
-- 🧍‍♂️ Módulo de atención a clientes y chat en vivo
-- 💳 Pasarela de pagos simulada
-- 📱 Progressive Web App (PWA) nativa
-
----
-
-## 🧠 Comunidad y contribución
-
-Se espera que desarrolladores puedan clonar este repositorio para:
-
-- Realizar sus propias pruebas
-- Integrar módulos de IA, recomendación, etc.
-- Validar conocimientos académicos o institucionales
-
-Contribuciones al roadmap son bienvenidas.
+- ✔️ Backend funcional con Express.js, Node y MySQL
+- ✔️ Autenticación JWT con hashing por `bcrypt`
+- ✔️ Gestión de roles y permisos en JSON
+- ✔️ Rutas protegidas y validadas con middlewares
+- ✔️ Frontend modular con HTML, Tailwind y scripts personalizados
+- ✔️ CRUDs de usuarios, productos, pedidos, marcas, categorías
+- ✔️ Base de datos relacional avanzada y normalizada
+- ✔️ Triggers para stock e importes en tiempo real
 
 ---
 
-> "Una herramienta didáctica para enseñar buenas prácticas, y una base sólida para digitalizar negocios locales en México."
+## 🚧 Objetivos para versión 1.0 beta (Q4 2025)
+
+### 🔐 Seguridad y Autenticación
+
+- Autenticación de dos factores (2FA) con códigos vía correo o app de autenticación
+- Expiración y rotación segura de tokens con refresh tokens
+- Auditoría y logging de accesos anómalos o múltiples intentos fallidos
+
+### 📧 Comunicación automatizada
+
+- Envío automático de confirmación de pedidos, cambios de estado y recuperación de cuenta (`nodemailer`)
+- Plantillas de correo personalizables
+- Notificaciones internas al administrador y alertas para vendedor/repartidor
+
+### 📦 Gestión de inventario y productos
+
+- Alertas automáticas de stock bajo con reglas configurables
+- Módulo para subida masiva de productos vía CSV
+- Control de variaciones de producto (tallas, colores, sabores)
+- Dashboard administrativo con filtros y gráficas de ventas
+
+### 📄 Facturación y Reportes
+
+- Exportación de pedidos e historial a PDF y Excel
+- Reportes automáticos por día, semana, mes
+- Panel de métricas con `chart.js` o `Recharts`
+
+### 📚 Documentación y APIs
+
+- Endpoints REST documentados con OpenAPI 3.0
+- Exploración interactiva con Swagger UI en `/api-docs`
+- Wiki dividido por tipo de usuario: administrador, desarrollador, cliente
+
+### 🔬 Calidad y despliegue
+
+- Cobertura mínima del 80% con Jest y Supertest
+- Pre-commit hooks con ESLint y Prettier
+- Integración continua con GitHub Actions (build, test, deploy)
+
+---
+
+## 🌐 Proyección para versiones 2.x (2026 y en adelante)
+
+### 🏪 Funciones Avanzadas
+
+- Soporte multi-tienda con subdominios o rutas independientes
+- Multi-rol: cliente que puede también ser proveedor
+- Gestión de devoluciones y cancelaciones con reembolso automático
+- Cross-selling y up-selling dinámico
+
+### 🌍 Localización
+
+- Interfaz multilenguaje: español, inglés, portugués
+- Conversión de moneda en tiempo real
+- Configuración regional por tienda
+
+### 📱 Experiencia Móvil
+
+- Progressive Web App (PWA) con caché offline y notificaciones push
+- Modo oscuro adaptativo
+- Interfaz optimizada para dispositivos móviles
+
+### 🧠 Inteligencia y Personalización
+
+- Módulo de recomendaciones por historial de compras
+- Dashboard inteligente con predicción de demanda
+- Chat en vivo con IA o integración con herramientas como Tawk.to
+
+### 💳 Integración de pagos
+
+- Conexión a pasarelas como Stripe, Conekta, PayPal y CoDi
+- Validación antifraude básica
+- Control de políticas de pago por producto o cliente
+
+---
+
+## 🧠 Comunidad y Contribución
+
+El objetivo final es fomentar una comunidad de desarrolladores, estudiantes y microempresarios que utilicen TianguiStore como:
+
+- Base para proyectos escolares o tesis
+- Plataforma mínima viable para validar ideas de negocio
+- Sistema educativo para enseñar backend, frontend, y DevOps
+
+Cualquier persona puede:
+
+- Clonar el repositorio
+- Crear su propia tienda adaptada
+- Proponer mejoras o módulos adicionales (puntos de fidelización, reseñas, etc.)
+
+---
+
+> _“Una herramienta educativa y profesional para digitalizar el comercio mexicano con ética, tecnología y accesibilidad.”_
