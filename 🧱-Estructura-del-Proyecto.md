@@ -1,6 +1,6 @@
 # 🧱 Estructura del Proyecto
 
-TianguiStore está organizado como un proyecto monolítico modular. A continuación, se detalla la jerarquía de carpetas y responsabilidades de cada módulo.
+TianguiStore está organizado como un proyecto monolítico modular. A continuación, se detalla la jerarquía de carpetas y las responsabilidades de cada módulo.
 
 ```
 tianguistore/
@@ -24,7 +24,7 @@ tianguistore/
 
 ## 🔍 Principios de diseño utilizados
 
-- Patrón **MVC** (Modelo, Vista, Controlador)
-- Modularidad por contexto de negocio
-- Uso de middlewares para validaciones y control de acceso
-- Enrutamiento explícito
+- **MVC (Modelo, Vista, Controlador):** Separa la lógica del negocio, la presentación y el acceso a datos.
+- **Modularidad por contexto:** Organiza el proyecto en módulos específicos para facilitar el mantenimiento y la escalabilidad.
+- **Uso de middlewares:** Implementa middlewares para validaciones, autenticación y seguridad.
+- **Enrutamiento explícito:** Define rutas claras y estructuradas para una mejor organización del código.
