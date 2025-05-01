@@ -84,8 +84,6 @@ Autoriza a una persona o empresa a desplegar múltiples instancias del sistema c
 
 ## ⚖️ Protección Legal
 
-- Código protegido conforme a la Ley Federal del Derecho de Autor en México
-- Las licencias incluyen contrato digital firmado
 - Se prohíbe el uso no autorizado, duplicación o eliminación de créditos sin consentimiento
 
 ---
