@@ -1,136 +1,101 @@
-# 📄 Licencia y Uso Profesional de TianguiStore (Versión Extendida)
+# 📄 Licencia y Uso Comercial de TianguiStore (Versión Adaptada)
 
-TianguiStore es un sistema de gestión de comercio electrónico diseñado con una filosofía híbrida: fomentar el aprendizaje y, al mismo tiempo, habilitar modelos comerciales viables, sostenibles y seguros. 
+**TianguiStore** es un sistema mexicano de comercio electrónico con enfoque dual: educativo y comercial. Su uso está regulado por un modelo de licenciamiento que permite aplicaciones prácticas, comerciales y escalables, protegiendo los derechos del autor y permitiendo múltiples esquemas de negocio.
 
 ---
 
-## 🎓 Licencia Educativa y de Uso Personal (Libre de Costos)
+## 🎓 Licencia Educativa y Personal (Libre de Costos)
 
-### 🧑‍🏫 Público objetivo:
-- Estudiantes de nivel medio superior y superior
-- Profesores de universidades y tecnológicos
-- Escuelas con talleres de programación y bases de datos
-- Instituciones educativas públicas y privadas
+**Orientada a:**
+- Instituciones educativas
+- Proyectos de tesis o asignaturas
+- Talleres escolares, prácticas profesionales
 
-### ✅ Derechos otorgados:
-- Uso sin costo con fines estrictamente académicos
-- Modificación local del código fuente
-- Despliegue en servidores de aula o entornos personales
-- Presentación del sistema como parte de trabajos escolares o de titulación
+### ✔️ Incluye:
+- Uso sin costo en ambientes académicos o no lucrativos
+- Modificación local del código para aprendizaje
+- Presentación en ferias, clases, exposiciones
 
 ### ⚠️ Restricciones:
-- Prohibido su uso con fines comerciales o lucrativos
-- No puede utilizarse para ofrecer productos o servicios reales al público
-- No puede eliminarse el aviso de autoría original
-- Está prohibida la redistribución pública del sistema sin permiso explícito
+- Prohibido lucrar, vender o generar ingresos con el sistema
+- No eliminar créditos del autor
+- Redistribución sin autorización está prohibida
 
 ---
 
-## 🏢 Licencia Comercial y Profesional (Contratada)
+## 🏢 Licencia Comercial Profesional
 
-TianguiStore puede ser usado como solución de comercio electrónico para PyMEs, cooperativas, negocios familiares, tiendas físicas, comercializadoras, empresas de servicios y plataformas de distribución.
-
-### 👥 Público objetivo:
-- Emprendedores que buscan su tienda online
-- Agencias de software o desarrolladores freelance
-- Incubadoras de negocios y coworkings
-- Gobiernos municipales o comunitarios (mercados locales)
+### 👥 Dirigido a:
+- PyMEs, cooperativas, negocios locales
+- Agencias de software, desarrolladores freelance
+- Gobiernos municipales y programas de digitalización
 
 ---
 
-## 🎛️ Modalidades Comerciales Disponibles
+## 🔄 Modalidades de Uso Comercial
 
-### 1. 🖥️ **On-Premise Profesional (Instalación en servidores del cliente)**
+### 1. 🖥️ Instalación Profesional (On-Premise)
 
-- El sistema se instala y configura en el entorno que el cliente elija (local o nube).
-- Ideal para quienes desean control total sobre sus datos.
-- Incluye guía de instalación, soporte por implementación y actualización bajo contrato.
+Sistema entregado, configurado y documentado para que el cliente lo ejecute en sus propios servidores (locales o en la nube).
 
-**Incluye:**
-- Licencia perpetua o anual renovable
-- Soporte técnico limitado o extendido
-- Capacitación inicial para el cliente
+- Licencia individual, con cláusulas de uso, soporte y actualización
+- Control total por parte del cliente
+- Capacitación técnica incluida bajo acuerdo
 
 ---
 
-### 2. ☁️ **SaaS Administrado (Acceso como servicio mensual)**
+### 2. ☁️ SaaS Administrado
 
-- El cliente no necesita instalar ni mantener el sistema.
-- Se le proporciona un subdominio personalizado bajo el dominio del desarrollador o dedicado.
-- Ideal para clientes sin conocimientos técnicos.
+TianguiStore se entrega como servicio (Software as a Service), hospedado por el autor en servidores seguros.
 
-**Incluye:**
-- Mantenimiento, respaldos, monitoreo
-- Soporte activo por correo o WhatsApp
-- Planes desde $250 MXN/mes
+- Incluye subdominio o dominio propio
+- Actualizaciones, respaldos y mantenimiento activo
+- Soporte técnico incluido según plan contratado
 
 ---
 
-### 3. 🎨 **White Label (Marca Blanca)**
+### 3. 🎨 Licencia Marca Blanca (White Label)
 
-- Se entrega una versión del sistema sin logotipos ni referencias al autor original.
-- El cliente puede revender, redistribuir o instalar bajo su propia marca.
+El sistema se entrega sin referencias visibles al autor. El cliente puede usarlo, reconfigurarlo o revenderlo bajo su propia marca.
 
-**Ideal para:**
-- Desarrolladores que deseen revender sin crear todo desde cero
-- Agencias que ofrezcan tiendas personalizadas
-
-**Condiciones:**
-- No se puede redistribuir como software gratuito
-- Se debe respetar la licencia por cada cliente final
-- Incluye un acuerdo formal con penalizaciones por incumplimiento
+- Permite personalización visual y técnica
+- Incluye acuerdo específico de redistribución por cliente final
+- No se permite revender como software gratuito o de código abierto
 
 ---
 
-### 4. 🧾 **Licencia de Distribución para Terceros**
+### 4. 🧾 Licencia de Distribución para Terceros
 
-- Autoriza a empresas o individuos a revender o gestionar múltiples instancias bajo licencia.
-- Se puede firmar por volumen, regiones o sector específico.
+Autoriza a una persona o empresa a desplegar múltiples instancias del sistema con control sobre cada uno de sus clientes finales.
 
-**Ejemplos:**
-- Cooperativas de productores
-- Redes de mercados locales
-- Desarrolladores que quieran replicar tiendas para cada cliente
+- Ideal para cooperativas, incubadoras, redes de proveedores
+- Incluye plantilla de cotización, formación técnica y soporte inicial
+- Sujeta a contrato con métricas claras por cliente o por región
 
 ---
 
-## 💼 Tarifas Comerciales de Referencia
+## 🧠 Condiciones Comerciales
 
-| Modalidad             | Costo base     | Forma de pago               |
-|-----------------------|----------------|-----------------------------|
-| Instalación On-Premise| $3,500 MXN     | Pago único por proyecto     |
-| SaaS (1 tienda)       | $250 MXN/mes   | Suscripción mensual         |
-| Marca Blanca          | $7,000 MXN     | Por licencia entregada      |
-| Distribución          | Desde $15,000 MXN | Según modelo acordado    |
-
-*Los precios son referenciales y se ajustan a cada proyecto con cotización formal.*
+- Todos los precios se establecen **según negociación individual** basada en alcance, personalización, tipo de cliente y modalidad
+- Se puede incluir soporte técnico, actualizaciones, formación y despliegue remoto como parte del contrato
+- Descuentos aplicables para sectores educativos, institucionales y sociales
 
 ---
 
-## 📄 Acuerdo Legal y Protección del Autor
+## ⚖️ Protección Legal
 
-- El código base y la arquitectura de TianguiStore son propiedad intelectual del autor: **I.S.C. Erick Renato Vega Ceron**.
-- Cualquier redistribución, uso fraudulento o venta no autorizada puede derivar en acciones legales conforme a la Ley Federal del Derecho de Autor en México.
-- Las licencias comerciales incluyen respaldo documental firmado, cláusulas de responsabilidad y confidencialidad.
-
----
-
-## 🧠 Consideraciones Éticas y Técnicas
-
-- El sistema promueve la soberanía tecnológica local.
-- Puede adaptarse a zonas sin internet constante (modo PWA).
-- Es compatible con alojamientos económicos (Hostinger, Contabo, VPS).
-- Es una alternativa ética a soluciones cerradas o de alto costo como Shopify o Tiendanube.
+- Código protegido conforme a la Ley Federal del Derecho de Autor en México
+- Las licencias incluyen contrato digital firmado
+- Se prohíbe el uso no autorizado, duplicación o eliminación de créditos sin consentimiento
 
 ---
 
-## 📬 Contacto Oficial
+## 📬 Contacto para Licenciamiento y Alianzas
 
-**Desarrollador y Autor:**  
-**I.S.C. Erick Renato Vega Ceron**  
+**Autor y Desarrollador:** I.S.C. Erick Renato Vega Ceron  
 📧 **Correo:** armsystechno@gmail.com  
-🌐 **Disponible para demos, cotizaciones y alianzas.**
+🌐 Disponible para alianzas, presentaciones, integración o propuestas personalizadas.
 
 ---
 
-> _“Una solución mexicana pensada para el presente digital de los pequeños negocios, con visión profesional, acceso ético y compromiso con el desarrollo local.”_
+> _“Hecho en México con visión ética, para digitalizar a quienes venden con propósito en el ecosistema comercial moderno.”_
